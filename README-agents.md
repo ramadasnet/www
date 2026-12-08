@@ -19,7 +19,7 @@ Personal landing page: a single static `index.html` (all CSS/JS inline, Geist fo
 
 - Every file at the repo root becomes a public asset except paths listed in `.assetsignore` — update it before adding dotfiles, notes or configs that shouldn't be published. It excludes `caldash/` and `wrangler.caldash.jsonc` from ramadas.net
 - Caldash pages share the header, footer (with the Impressum card) and `style.css`; keep the markup in sync across all pages. The privacy policy and terms describe the app's real data flows (calendar provider, Google Tasks, weather.ramadas.net behind Cloudflare, Play Billing, Android backup): update them and their "Last updated" date when the app's data handling changes
-- The Google Play badge on the Caldash landing page is a non-link "Coming soon" span; the HTML comment above it has the Play Store URL to use at launch
+- The Google Play badge on the Caldash landing page links to the Play Store listing, labelled "Early access" while the app is in testing; the HTML comment above it says what to change at public launch
 
 ## Pointers
 

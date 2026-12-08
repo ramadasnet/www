@@ -211,6 +211,12 @@ main {
     color: var(--accent-ink);
     font-weight: 500;
     letter-spacing: -0.01em;
+    transition: background-color 0.15s ease;
+}
+
+.play-badge:hover,
+.play-badge:focus-visible {
+    background: var(--paper);
 }
 
 .play-badge svg {
