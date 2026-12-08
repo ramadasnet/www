@@ -125,7 +125,6 @@ button:focus-visible {
     border-radius: 6px;
 }
 
-.nav,
 .links {
     display: flex;
     align-items: center;
@@ -138,15 +137,11 @@ button:focus-visible {
     text-transform: uppercase;
 }
 
-.nav a,
 .links a {
     padding: 5px 0;
     transition: color 0.2s ease;
 }
 
-.nav a:hover,
-.nav a:focus-visible,
-.nav a[aria-current="page"],
 .links a:hover,
 .links a:focus-visible,
 .links a[aria-current="page"] {
@@ -844,18 +839,8 @@ main {
 
 @media (max-width: 699px) {
     .top {
-        align-items: flex-start;
         padding-top: 16px;
         padding-bottom: 16px;
-    }
-
-    .nav {
-        justify-content: flex-end;
-        flex-wrap: nowrap;
-        max-width: none;
-        gap: 4px 10px;
-        font-size: 9.5px;
-        letter-spacing: 0.05em;
     }
 
     .hero {
@@ -907,12 +892,6 @@ main {
     .brand img {
         width: 24px;
         height: 24px;
-    }
-
-    .nav {
-        gap: 4px 8px;
-        font-size: 9px;
-        letter-spacing: 0.04em;
     }
 
     .hero h1 {
