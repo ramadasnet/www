@@ -174,40 +174,13 @@ main {
     padding-bottom: 64px;
 }
 
-.beacon {
-    margin: 0;
-}
-
-.beacon .name {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    color: var(--accent);
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 500;
-    line-height: 1.2;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-}
-
-.beacon .name::before {
-    content: "";
-    flex: none;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 8px var(--accent);
-}
-
 .hero-copy {
     max-width: 760px;
 }
 
 .hero h1 {
     max-width: 800px;
-    margin: 18px 0 20px;
+    margin: 0 0 20px;
     font-size: clamp(3rem, 14vw, 6.8rem);
     font-weight: 500;
     line-height: 0.94;
@@ -457,7 +430,6 @@ main {
 
 .privacy-panel h2 {
     max-width: 720px;
-    margin-top: 14px;
     font-size: clamp(1.8rem, 6vw, 3.3rem);
 }
 
@@ -565,7 +537,7 @@ main {
 }
 
 .not-found h1 {
-    margin: 18px 0 16px;
+    margin: 0 0 16px;
     font-size: clamp(3rem, 13vw, 6rem);
     font-weight: 500;
     line-height: 0.95;
