@@ -1,0 +1,12 @@
+{
+    "name": "caldash-ramadas-net",
+    "compatibility_date": "2026-10-17",
+    "workers_dev": false,
+    "assets": {
+        "directory": "./caldash",
+        "not_found_handling": "404-page"
+    },
+    "routes": [
+        {"pattern": "caldash.ramadas.net", "custom_domain": true}
+    ]
+}

@@ -7,3 +7,5 @@ node_modules
 AGENTS.md
 README.md
 wrangler.jsonc
+caldash
+wrangler.caldash.jsonc
