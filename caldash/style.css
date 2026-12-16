@@ -347,6 +347,11 @@ main {
     min-width: 0;
 }
 
+.portrait-shot {
+    width: min(100%, 240px);
+    margin: 0 auto;
+}
+
 .small-features {
     display: grid;
     gap: 1px;
@@ -372,6 +377,37 @@ main {
     color: var(--quiet);
     font-size: 13px;
     line-height: 1.45;
+}
+
+.integration-features {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.integration-features .small-feature {
+    grid-template-rows: auto 1fr auto;
+    gap: 8px;
+    padding: 20px;
+}
+
+.integration-features h3,
+.integration-features p {
+    margin: 0;
+}
+
+.integration-features h3 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.integration-features p {
+    color: var(--dim);
+    font-size: 14px;
+}
+
+.integration-features a {
+    justify-self: start;
 }
 
 .theme-gallery {
@@ -798,6 +834,10 @@ main {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .integration-features {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
     .plans {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -874,19 +914,13 @@ main {
     }
 
     .imprint .card {
-        right: auto;
-        left: 50%;
-        transform: translateX(-50%) translateY(8px);
+        right: 0;
+        left: 0;
+        margin-inline: auto;
     }
 
     .imprint .card::before {
         display: none;
-    }
-
-    .imprint:hover .card,
-    .imprint:focus .card,
-    .imprint:focus-visible .card {
-        transform: translateX(-50%) translateY(0);
     }
 }
 

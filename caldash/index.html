@@ -47,17 +47,17 @@
                 <div class="hero-shot">
                     <div class="tablet">
                         <img
-                            src="/img/month-material-light-800.webp"
-                            srcset="/img/month-material-light-800.webp 800w, /img/month-material-light-1600.webp 1600w"
+                            src="/img/caldash-glass-800.webp"
+                            srcset="/img/caldash-glass-800.webp 800w, /img/caldash-glass-1600.webp 1600w"
                             sizes="(min-width: 1180px) 630px, (min-width: 960px) 54vw, 100vw"
                             width="1600"
-                            height="1000"
-                            alt="Caldash month view on a tablet, showing colour-coded family events and a task panel"
+                            height="720"
+                            alt="The Caldash view in Glass, with the month grid beside today's schedule"
                             loading="eager"
                             fetchpriority="high"
                         />
                     </div>
-                    <p class="caption">Month view · Material light</p>
+                    <p class="caption">Caldash view · Glass</p>
                 </div>
             </section>
 
@@ -70,7 +70,7 @@
                 <div class="feature">
                     <div class="feature-copy">
                         <h3>The calendars you already have.</h3>
-                        <p>Show calendars from any account on the tablet, including local calendars. Each person can keep a distinct colour, and optional labels make it clear whose event is whose.</p>
+                        <p>Show calendars from any account on the tablet, including local calendars. Give each person a distinct colour and turn on calendar labels to hide or show their events with a tap.</p>
                         <p class="detail">Choose calendars individually. Caldash updates as soon as Android syncs new events.</p>
                     </div>
                     <div class="feature-shot tablet">
@@ -107,28 +107,31 @@
 
                 <div class="feature">
                     <div class="feature-copy">
-                        <h3>Four ways to look at the week.</h3>
-                        <p>Switch between Month, Next days, Schedule and Per calendar. Swipe or use the arrows to move through time, while the dashboard rolls forward when today is done.</p>
-                        <p class="detail">Schedule shows the next 45 days. Per calendar gives each person or list its own column.</p>
+                        <h3>See the month and what's next.</h3>
+                        <p>The default Caldash view pairs the month with a five-day schedule. Switch the panel to Tasks when enabled, or turn the tablet upright to stack the month above the panel.</p>
+                        <p class="detail">Overdue tasks in the Caldash schedule collapse when there are more than three. For a different layout, choose Month, Next days, Schedule or Per calendar.</p>
                     </div>
-                    <div class="feature-shot tablet">
-                        <img
-                            src="/img/schedule-starlight-800.webp"
-                            srcset="/img/schedule-starlight-800.webp 800w, /img/schedule-starlight-1600.webp 1600w"
-                            sizes="(min-width: 960px) 56vw, 100vw"
-                            width="1600"
-                            height="1000"
-                            alt="Caldash schedule view in the Starlight theme listing upcoming family events"
-                            loading="lazy"
-                        />
-                    </div>
+                    <figure class="feature-shot portrait-shot">
+                        <div class="tablet">
+                            <img
+                                src="/img/caldash-portrait-360.webp"
+                                srcset="/img/caldash-portrait-360.webp 360w, /img/caldash-portrait-720.webp 720w"
+                                sizes="240px"
+                                width="360"
+                                height="800"
+                                alt="The Caldash view in portrait, with the month above the schedule"
+                                loading="lazy"
+                            />
+                        </div>
+                        <figcaption class="caption">Caldash view · Portrait</figcaption>
+                    </figure>
                 </div>
 
                 <div class="feature">
                     <div class="feature-copy">
                         <h3>Awake when it matters.</h3>
-                        <p>Keep the screen always on, wake it around events, or save battery. Large reminder popups can appear 60, 30 and 5 minutes before events, with an optional chime.</p>
-                        <p class="detail">Smart mode is the default. Battery saver keeps the screen dark until just before the next event.</p>
+                        <p>Keep the screen always on, wake it around events, or save battery. Large reminder popups can appear 60, 30 and 5 minutes before events, with a choice of ten sounds.</p>
+                        <p class="detail">Set quiet hours for the whole dashboard, or choose a different reminder, sound or quiet-hours setting for each calendar.</p>
                     </div>
                     <div class="feature-shot tablet">
                         <img
@@ -146,7 +149,7 @@
                 <div class="feature">
                     <div class="feature-copy">
                         <h3>A look that fits the room.</h3>
-                        <p>Material, Glass, Starlight and Paper each come in light and dark versions. The layout and behaviour stay the same, so everyone already knows how the dashboard works.</p>
+                        <p>Material, Glass, Starlight and Paper each come in light and dark versions. The updated Glass theme brings translucent controls and frosted panels to Android.</p>
                         <p class="detail">Paper imitates e-ink. Starlight takes inspiration from dedicated family displays.</p>
                     </div>
                     <div class="feature-shot theme-gallery" aria-label="Caldash theme gallery">
@@ -196,7 +199,7 @@
                 <div class="feature">
                     <div class="feature-copy">
                         <h3>Weather where you need it.</h3>
-                        <p>PRO adds the current temperature beside the clock and a small daily forecast on the calendar, up to five days ahead. The location is rounded to about one kilometre before the request leaves the tablet.</p>
+                        <p>PRO adds the current temperature beside the date and a small daily forecast on the calendar, up to five days ahead. The location is rounded to about one kilometre before the request leaves the tablet.</p>
                         <p class="detail">Weather refreshes at most once an hour and only while the screen is on.</p>
                     </div>
                     <div class="feature-shot tablet">
@@ -240,10 +243,34 @@
                 </div>
             </section>
 
+            <section class="section" id="integrations" aria-labelledby="integrations-title">
+                <div class="section-head">
+                    <h2 id="integrations-title">Make Caldash part of your routine.</h2>
+                    <p>Pause reminders when everyone leaves, resume them when someone gets home, or bring up overdue tasks when it's time to do them.</p>
+                </div>
+                <ul class="small-features integration-features">
+                    <li class="small-feature">
+                        <h3>Android broadcast intents</h3>
+                        <p>Send Home, Away or overdue-task actions from an automation app such as Home Assistant. Enable automation in Caldash first.</p>
+                        <a class="text-link" href="https://github.com/ramadasnet/caldash#android-automation">Android automation setup</a>
+                    </li>
+                    <li class="small-feature">
+                        <h3>Apple Shortcuts</h3>
+                        <p>The native iPad and iPhone app offers the same actions through App Intents in Shortcuts. It requires iPadOS or iOS 26 or later.</p>
+                        <a class="text-link" href="https://github.com/ramadasnet/caldash/blob/master/ios/README.md#apple-shortcuts-and-url-automation">Apple setup and shortcuts</a>
+                    </li>
+                    <li class="small-feature">
+                        <h3>Automatic call answering</h3>
+                        <p>With Android PRO, opt in to hands-free answering for supported calls from WhatsApp, Signal, Google Meet and Telegram. Choose a delay and optionally limit who can get through by name or number. For Telegram, use numbers rather than names.</p>
+                        <a class="text-link" href="https://github.com/ramadasnet/caldash#features">Android call support and permissions</a>
+                    </li>
+                </ul>
+            </section>
+
             <section class="privacy-callout" aria-labelledby="privacy-title">
                 <div class="privacy-panel">
                     <h2 id="privacy-title">Your calendar stays on your tablet.</h2>
-                    <p>No Caldash account. No ads. No analytics. No tracking. Events and tasks are read on the device, and optional weather requests use only a rounded approximate location.</p>
+                    <p>The app has no Caldash account, ads or analytics. Caldash reads events and tasks on the device and uses only a rounded approximate location for optional weather requests.</p>
                     <a class="text-link" href="/privacy">Read the privacy policy</a>
                 </div>
             </section>
@@ -261,9 +288,10 @@
                         </div>
                         <ul>
                             <li>1 calendar and 1 task list</li>
-                            <li>Month, Next days, Schedule and Per calendar views</li>
+                            <li>All five views, including the split Caldash view</li>
                             <li>All themes, in light and dark</li>
                             <li>Large event reminders and screen control</li>
+                            <li>Android automation via broadcast intents</li>
                         </ul>
                     </div>
                     <div class="plan pro">
@@ -274,12 +302,13 @@
                         <ul>
                             <li>Unlimited calendars and task lists</li>
                             <li>Current weather and daily forecasts</li>
+                            <li>Optional automatic call answering on Android</li>
                             <li>One-time Google Play purchase, not a subscription</li>
                             <li>7-day PRO trial on every install</li>
                         </ul>
                     </div>
                 </div>
-                <p class="trial">Android 12 or later · Designed for landscape tablets</p>
+                <p class="trial">Android 12 or later · Landscape and portrait layouts</p>
             </section>
         </main>
 

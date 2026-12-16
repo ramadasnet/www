@@ -27,7 +27,7 @@
 
         <main class="doc" id="main">
             <h1>Privacy Policy</h1>
-            <p class="meta">Last updated: 11 December 2026</p>
+            <p class="meta">Last updated: 16 December 2026</p>
             <p class="lede">
                 Caldash is built to keep your family's data on your tablet. The app has no Caldash account, no advertising, no analytics and no tracking. This policy explains which data the Caldash Android app and this website use, where it
                 goes, and what your rights are.
@@ -69,6 +69,7 @@
                 <li>Caldash reads your calendars and tasks on the device. We never receive your events or tasks.</li>
                 <li>If you connect Google Tasks, your tasks travel directly between your tablet and Google.</li>
                 <li>If you use the weather feature, your approximate location (rounded to about 1 km) is sent to our weather service to get a forecast. It is not stored.</li>
+                <li>If you turn on automatic call answering, Caldash checks incoming calls on the device. Caldash does not send call details to us or to third parties.</li>
                 <li>Purchases are handled by Google Play. We never see your payment details.</li>
                 <li>The app has no advertising, analytics, crash reporting or tracking SDKs. This website sets no cookies and uses only self-hosted, cookieless analytics for basic visit statistics.</li>
             </ul>
@@ -144,8 +145,8 @@
 
             <h2 id="device">7. Data stored on your device and backups</h2>
             <p>
-                Caldash stores its settings on the device: for example the selected calendars and task lists, custom colours, theme, view, screen and reminder preferences, the connected Google account email, and the unlocked PRO state. It
-                also caches the last weather response. Uninstalling Caldash or clearing its data in Android settings deletes all of this.
+                Caldash stores its settings on the device: for example the selected calendars and task lists, custom colours, theme, view, screen and reminder preferences, the connected Google account email, the unlocked PRO state and any
+                caller names or phone numbers you add to the automatic answering list. It also caches the last weather response. Uninstalling Caldash or clearing its data in Android settings deletes all of this.
             </p>
             <p>
                 If Android backup is turned on for your device, Android may include the Caldash settings in your device backup with your Google account, or copy them during a transfer to a new device. These backups are handled by Google
@@ -160,6 +161,11 @@
                 <li><strong>Approximate location:</strong> only for the weather feature. See <a href="#weather">Weather and location</a>.</li>
                 <li><strong>Internet and network state:</strong> for Google Tasks, weather and Google Play purchases.</li>
                 <li><strong>Notifications:</strong> to show event reminders.</li>
+                <li>
+                    <strong>Notification access (optional):</strong> to recognise incoming calls from supported apps and answer them if you enable automatic call answering. Caldash uses information from incoming-call notifications to check
+                    your caller list locally and does not transmit it.
+                </li>
+                <li><strong>Phone (optional):</strong> to detect and answer regular phone calls when automatic answering is on and the caller list is empty.</li>
                 <li><strong>Exact alarms, wake lock, turn screen on and run at startup:</strong> to turn the screen on before events and to restore reminders and screen schedules after a restart or a time change.</li>
                 <li>
                     <strong>Device admin (optional):</strong> only if you turn on "Let Caldash turn the screen off". Caldash uses it only to lock the screen. It does not use any other device admin function.
