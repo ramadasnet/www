@@ -11,7 +11,7 @@ Personal landing page: a single static `index.html` (all CSS/JS inline, Geist fo
 - No build step, no `package.json`, no tests — edit `index.html` directly
 - `wrangler.jsonc`: `assets.directory: "."`, `workers_dev: false`, custom-domain routes only
 - `wrangler.caldash.jsonc`: `assets.directory: "./caldash"`, `not_found_handling: "404-page"`, default html_handling (so `/privacy` serves `privacy.html`)
-- `wrangler.aiglances.jsonc`: `assets.directory: "./aiglances"`, `not_found_handling: "404-page"`, strict CSP in `aiglances/_headers`
+- `wrangler.aiglances.jsonc`: `assets.directory: "./aiglances"`, strict CSP in `aiglances/_headers`
 
 ## Commands
 
