@@ -6,6 +6,8 @@ node_modules
 .gitignore
 AGENTS.md
 README.md
+README-agents.md
+REVIEW.md
 wrangler.jsonc
 caldash
 wrangler.caldash.jsonc
