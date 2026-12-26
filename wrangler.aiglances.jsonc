@@ -1,0 +1,11 @@
+{
+    "name": "aiglances-ramadas-net",
+    "compatibility_date": "2026-10-17",
+    "workers_dev": false,
+    "assets": {
+        "directory": "./aiglances"
+    },
+    "routes": [
+        {"pattern": "aiglances.ramadas.net", "custom_domain": true}
+    ]
+}
