@@ -40,7 +40,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--paper); font-size: 18px; font-weight: 500; letter-spacing: -0.03em; text-decoration: none; }
 nav { display: flex; gap: 20px; }
 nav a, footer a { color: var(--dim); text-decoration: none; }
-nav a:hover, footer a:hover { color: var(--paper); }
+nav a:hover, footer a:hover, nav a[aria-current], footer a[aria-current] { color: var(--paper); }
+.skip { position: fixed; top: 12px; left: 12px; z-index: 1; padding: 8px 12px; border: 1px solid var(--accent); border-radius: 4px; background: var(--panel); color: var(--paper); transform: translateY(-160%); }
+.skip:focus-visible { transform: none; }
 
 .caption { color: var(--quiet); font: 12px/1.4 "Geist Mono", ui-monospace, monospace; letter-spacing: 0.1em; text-transform: uppercase; }
 .fine { color: var(--quiet); font-size: 14px; }
@@ -91,6 +93,23 @@ p code { overflow-wrap: anywhere; font: 0.9em "Geist Mono", ui-monospace, monosp
 
 .providers { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 20px; }
 .providers li { padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: 99px; background: var(--panel); }
+
+/* The privacy policy. */
+.doc { max-width: calc(68ch + 40px); padding-top: 56px; line-height: 1.7; }
+.doc h1 { margin-bottom: 16px; font-size: clamp(2.5rem, 9vw, 4.5rem); line-height: 1; letter-spacing: -0.06em; }
+.doc h2 { margin: 52px 0 14px; scroll-margin-top: 24px; font-size: 25px; line-height: 1.2; letter-spacing: -0.035em; }
+.doc h3 { margin: 26px 0 10px; font-size: 17px; letter-spacing: -0.02em; }
+.doc p:not(.caption), .doc li, .doc address { color: var(--dim); }
+.doc p, .doc ul, .doc address { margin: 14px 0; }
+.doc address { font-style: normal; }
+.doc .lead { margin-top: 28px; }
+.doc ul { padding-left: 22px; list-style: disc; }
+.doc li + li { margin-top: 7px; }
+.doc strong { color: var(--paper); }
+.doc code { overflow-wrap: anywhere; font: 0.9em "Geist Mono", ui-monospace, monospace; }
+.toc { display: block; margin: 34px 0 44px; }
+.toc ol { padding-left: 24px; list-style: decimal; font-size: 15px; }
+.toc a { text-decoration: underline; text-decoration-color: var(--line-strong); }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 96px; padding-top: 24px; padding-bottom: max(32px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); color: var(--quiet); font-size: 14px; }
 footer p:last-child { display: flex; flex-wrap: wrap; gap: 20px; }
